@@ -574,34 +574,271 @@
     display: flex;
 
 }
+
+.mareck img{
+ width: 200px;
+ margin-top: 70px;
+}
+
+
 .taptaptap img{
     width: 135px;
     padding: 17px;
 }
 
 
-
-
-
-/* Jasper ai  responsiveness*/
-# Responsive CSS For Your Jasper Website
-
-Add this entire code at the BOTTOM of your current CSS file.
-
-```css
-/* =========================================
-   RESPONSIVE DESIGN
-========================================= */
-
-html,
-body{
-    overflow-x:hidden;
+.menu{
+    display: inline-block;
 }
 
-img{
-    max-width:100%;
-    height:auto;
+.slider{
+    width: 1000px;
+    height: 400px;
+    /* overflow: hidden; */
+    margin: auto;
 }
+
+.track{
+    display: flex;
+    width: 900px; /* 3 images × 300px */
+    animation: slide 12s infinite;
+    gap: 20px;
+}
+
+.track img{
+    width: 1000px;
+    height: 400px;
+    object-fit: cover;
+}
+
+@keyframes slide{
+    0%, 25%{
+        transform: translateX(0);
+    }
+
+    43%, 68%{
+        transform: translateX(-600px);
+    }
+
+    66%, 91%{
+        transform: translateX(-700px);
+    }
+
+    100%{
+        transform: translateX(0);
+    }
+}
+
+
+/* Responsiveness Design */
+
+
+@media (max-width:480px){
+
+
+    .navbar img{
+        width:70px;
+        margin-left: 0px;
+    }
+    .slide{
+        display: none;
+    }
+    .navlinks li{
+        display: none;
+    }
+
+    .menu{
+        display: inline-block;
+    }
+
+    #uline{
+        flex-direction:column;
+        align-items:center;
+        gap:12px;
+    }
+
+    #nav-right a{
+       display: none;
+    }
+
+    #nav-right button{
+        display: none;
+    }
+
+    .header{
+        margin-top:20px;
+    }
+
+    .header button{
+        width:95%;
+        font-size:13px;
+        line-height:1.5;
+    }
+
+    .work{
+        font-size:40px;
+        line-height:1.1;
+        letter-spacing:-1px;
+    }
+
+    .work p{
+        font-size:16px;
+        padding:20px;
+    }
+
+    .speed{
+        flex-direction:column;
+    }
+
+    .button1,
+    .button2{
+        width:90%;
+        max-width:280px;
+    }
+
+    .world strong{
+        font-size:20px;
+        text-align:center;
+        padding:40px 20px 0;
+    }
+
+    .jasper button{
+        margin-top:100px;
+    }
+
+    .jasper h1{
+        font-size:30px;
+        line-height:1.2;
+    }
+
+    .jasper p{
+        font-size:15px;
+    }
+
+    .jasper a{
+        width:90%;
+        max-width:260px;
+    }
+
+    .img img{
+        width:100%;
+        padding:0 20px;
+    }
+
+    .workmodern h1{
+        font-size:32px;
+        line-height:1.3;
+    }
+
+    .doubt p{
+        padding:20px;
+    }
+
+    .doubt li{
+        font-size:18px;
+        line-height:1.8;
+        padding:0 20px;
+    }
+
+    #workmodernimg{
+        width:100%;
+        padding:0 20px;
+    }
+
+    .marketing span{
+        font-size:35px;
+        line-height:1.2;
+    }
+
+    .buttons{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    #buttons-green,
+    .tab{
+        width:90%;
+        max-width:300px;
+        text-align:center;
+    }
+
+    .customers{
+        width:80%;
+        margin-top:100px;
+        padding:10px;
+    }
+
+    .proven{
+        font-size:38px;
+        line-height:1.2;
+    }
+
+    .proven button{
+        width:90%;
+        max-width:280px;
+    }
+
+    .hero{
+        margin-top:120px;
+        padding:0 20px;
+    }
+
+    .hero h1{
+        font-size:42px;
+        line-height:1.2;
+    }
+
+    .btn{
+        width:100%;
+        max-width:280px;
+    }
+
+    .her{
+        min-height:auto;
+        gap:40px;
+    }
+
+    .her-text h1{
+        font-size:40px;
+        line-height:1.1;
+    }
+
+    .her-text p{
+        font-size:16px;
+    }
+
+    .her-btn{
+        width:100%;
+        max-width:260px;
+        padding:18px 25px;
+        font-size:18px;
+    }
+
+    .footer{
+        grid-template-columns:1fr;
+        padding:40px 20px;
+    }
+
+    .footer-column h2{
+        font-size:22px;
+    }
+
+    .button-container{
+        align-items:flex-start;
+    }
+
+    .demo-btn,
+    .trial-btn{
+        width:100%;
+        max-width:260px;
+    }
+
+    .taptaptap{
+        justify-content:center;
+        margin-top:30px;
+    }
+}
+
 
 /* =========================
    LARGE TABLETS
@@ -791,244 +1028,5 @@ img{
     .footer{
         grid-template-columns:1fr 1fr;
         gap:40px;
-    }
-}
-
-/* =========================
-   MOBILE DEVICES
-========================= */
-@media (max-width:768px){
-
-    .navbar{
-        flex-direction:column;
-        padding:15px;
-    }
-
-    .navbar img{
-        width:120px;
-    }
-
-    .navlinks{
-        width:100%;
-    }
-
-    #uline{
-        flex-direction:column;
-        align-items:center;
-        gap:12px;
-    }
-
-    #nav-right{
-        flex-direction:column;
-        width:100%;
-    }
-
-    #nav-right button{
-        width:100%;
-        max-width:250px;
-    }
-
-    .header{
-        margin-top:20px;
-    }
-
-    .header button{
-        width:95%;
-        font-size:13px;
-        line-height:1.5;
-    }
-
-    .work{
-        font-size:40px;
-        line-height:1.1;
-        letter-spacing:-1px;
-    }
-
-    .work p{
-        font-size:16px;
-        padding:20px;
-    }
-
-    .speed{
-        flex-direction:column;
-    }
-
-    .button1,
-    .button2{
-        width:90%;
-        max-width:280px;
-    }
-
-    .world strong{
-        font-size:20px;
-        text-align:center;
-        padding:40px 20px 0;
-    }
-
-    .jasper button{
-        margin-top:100px;
-    }
-
-    .jasper h1{
-        font-size:30px;
-        line-height:1.2;
-    }
-
-    .jasper p{
-        font-size:15px;
-    }
-
-    .jasper a{
-        width:90%;
-        max-width:260px;
-    }
-
-    .img img{
-        width:100%;
-        padding:0 20px;
-    }
-
-    .workmodern h1{
-        font-size:32px;
-        line-height:1.3;
-    }
-
-    .doubt p{
-        padding:20px;
-    }
-
-    .doubt li{
-        font-size:18px;
-        line-height:1.8;
-        padding:0 20px;
-    }
-
-    #workmodernimg{
-        width:100%;
-        padding:0 20px;
-    }
-
-    .marketing span{
-        font-size:35px;
-        line-height:1.2;
-    }
-
-    .buttons{
-        flex-direction:column;
-        align-items:center;
-    }
-
-    #buttons-green,
-    .tab{
-        width:90%;
-        max-width:300px;
-        text-align:center;
-    }
-
-    .customers{
-        width:80%;
-        margin-top:100px;
-        padding:10px;
-    }
-
-    .proven{
-        font-size:38px;
-        line-height:1.2;
-    }
-
-    .proven button{
-        width:90%;
-        max-width:280px;
-    }
-
-    .hero{
-        margin-top:120px;
-        padding:0 20px;
-    }
-
-    .hero h1{
-        font-size:42px;
-        line-height:1.2;
-    }
-
-    .btn{
-        width:100%;
-        max-width:280px;
-    }
-
-    .her{
-        min-height:auto;
-        gap:40px;
-    }
-
-    .her-text h1{
-        font-size:40px;
-        line-height:1.1;
-    }
-
-    .her-text p{
-        font-size:16px;
-    }
-
-    .her-btn{
-        width:100%;
-        max-width:260px;
-        padding:18px 25px;
-        font-size:18px;
-    }
-
-    .footer{
-        grid-template-columns:1fr;
-        padding:40px 20px;
-    }
-
-    .footer-column h2{
-        font-size:22px;
-    }
-
-    .button-container{
-        align-items:flex-start;
-    }
-
-    .demo-btn,
-    .trial-btn{
-        width:100%;
-        max-width:260px;
-    }
-
-    .taptaptap{
-        justify-content:center;
-        margin-top:30px;
-    }
-}
-
-/* =========================
-   SMALL MOBILE DEVICES
-========================= */
-@media (max-width:480px){
-
-    .work{
-        font-size:32px;
-    }
-
-    .marketing span{
-        font-size:28px;
-    }
-
-    .proven{
-        font-size:30px;
-    }
-
-    .hero h1{
-        font-size:34px;
-    }
-
-    .her-text h1{
-        font-size:34px;
-    }
-
-    .jasper h1,
-    .workmodern h1{
-        font-size:26px;
     }
 }
